@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "environment": "staging",
+  "deploymentRunId": "48277160716",
+  "infraCommit": "9a3a97fedcac74d56a8321f7aa2f085a09281775",
+  "deploymentUrl": "https://github.com/68CS-hotel-booking-system/infrastructure/actions/runs/48277160716",
+  "frontend": {
+    "image": "ghcr.io/68cs-hotel-booking-system/frontend@sha256:5c1f7ec089fc12d74adf91bb01db9179d7bd4c410ab480400f3633b9587e0c4b",
+    "commit": "58402968b8d349b783f115fa92a685a82d7cbf14",
+    "sourceTree": "453801880b85875e414c419966b8830a6653f3e1"
+  },
+  "backend": {
+    "image": "ghcr.io/68cs-hotel-booking-system/backend-api@sha256:a902afa97191d3a5001bce6114a615976fc51b502882cb9c238dde851924b3e2",
+    "commit": "9ab9e59ed02f3a2c0b0412e8670dbf011eed3fdc",
+    "sourceTree": "7c6be16c0724e3b5f86a39f24e0cb797a59cd719"
+  },
+  "releaseId": "v0.3.2"
+}
